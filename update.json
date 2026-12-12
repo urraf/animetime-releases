@@ -1,18 +1,18 @@
 {
-  "version": "1.0.0",
-  "build": 2,
-  "minBuild": 2,
-  "notes": "First release of AnimeTime: anime streaming with its own player, Sub/Dub, downloads for offline, MyAnimeList rankings, schedule, My List, phone and tablet layouts.",
+  "version": "1.0.1",
+  "build": 3,
+  "minBuild": 3,
+  "notes": "Search by several genres at once (e.g. Action + Romance). Player page: shows a few episodes with View all, More like this below, and download choices (this episode, next 5, all, or pick episodes). Fixed: Back on a title page closing the app, stretched Subtitles text in player settings, ratings cut off on small phones. Smoother scrolling.",
   "apks": {
-    "arm64-v8a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.0/AnimeTime-1.0.0.apk",
-    "armeabi-v7a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.0/AnimeTime-1.0.0-older-32bit-phones.apk"
+    "arm64-v8a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.1/AnimeTime-1.0.1.apk",
+    "armeabi-v7a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.1/AnimeTime-1.0.1-older-32bit-phones.apk"
   },
   "sizes": {
-    "arm64-v8a": 23138408,
-    "armeabi-v7a": 20813264
+    "arm64-v8a": 23270060,
+    "armeabi-v7a": 20944912
   },
   "sha256": {
-    "arm64-v8a": "2f7d41df2c6a9e8a48d2191da6082a9eff98ab42293957dedfe5083c54405f66",
-    "armeabi-v7a": "f055446701784d26754552ed98ae3afa64b609c8e480d10e7ca42c2952e1f0a9"
+    "arm64-v8a": "ca6973c47ed8f5ac84f345bcf40f202787624e119de17be8e15046c40acb3a06",
+    "armeabi-v7a": "98fab5233b997c6b3f93bae976809e127850ddf6827b14e7f2b425172120ee5b"
   }
 }
