@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "build": 2,
+  "minBuild": 2,
+  "notes": "First release of AnimeTime: anime streaming with its own player, Sub/Dub, downloads for offline, MyAnimeList rankings, schedule, My List, phone and tablet layouts.",
+  "apks": {
+    "arm64-v8a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.0/AnimeTime-1.0.0.apk",
+    "armeabi-v7a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.0/AnimeTime-1.0.0-older-32bit-phones.apk"
+  },
+  "sizes": {
+    "arm64-v8a": 23138408,
+    "armeabi-v7a": 20813264
+  },
+  "sha256": {
+    "arm64-v8a": "2f7d41df2c6a9e8a48d2191da6082a9eff98ab42293957dedfe5083c54405f66",
+    "armeabi-v7a": "f055446701784d26754552ed98ae3afa64b609c8e480d10e7ca42c2952e1f0a9"
+  }
+}
