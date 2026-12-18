@@ -1,18 +1,18 @@
 {
-  "version": "1.0.2",
-  "build": 4,
-  "minBuild": 4,
-  "notes": "New AnimeTime wordmark: the A-play logo is now the A of AnimeTime, in the app and the opening.",
+  "version": "1.0.3",
+  "build": 5,
+  "minBuild": 5,
+  "notes": "All seasons and movies of an anime in one row, and the next season plays by itself. Dub stays on until you change it. Intros and credits skip automatically. New anime openings. Tablets turn sideways again.",
   "apks": {
-    "arm64-v8a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.2/AnimeTime-1.0.2.apk",
-    "armeabi-v7a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.2/AnimeTime-1.0.2-older-32bit-phones.apk"
+    "arm64-v8a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.3/AnimeTime-1.0.3.apk",
+    "armeabi-v7a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.3/AnimeTime-1.0.3-older-32bit-phones.apk"
   },
   "sizes": {
-    "arm64-v8a": 23270060,
-    "armeabi-v7a": 20944912
+    "arm64-v8a": 23466668,
+    "armeabi-v7a": 21190672
   },
   "sha256": {
-    "arm64-v8a": "a8c1670af75f8a4df34b2eda08a21037ded5f6dd43a131e9ba5f80dd2695d2ab",
-    "armeabi-v7a": "b1d44af13c75c21e40571ea00fe1dcb2aefb67f3a32b745c861adabece7a2c29"
+    "arm64-v8a": "bc93db3002928433484265e0d90d26be31b4cdeaef254a24fcf2bd02582f1d41",
+    "armeabi-v7a": "07d6641ffcbb0874fef1db6d57a81e853571b1ece699e3c2bd6b2a28675f37ae"
   }
 }
