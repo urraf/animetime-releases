@@ -1,18 +1,18 @@
 {
-  "version": "1.0.3",
-  "build": 5,
-  "minBuild": 5,
-  "notes": "All seasons and movies of an anime in one row, and the next season plays by itself. Dub stays on until you change it. Intros and credits skip automatically. New anime openings. Tablets turn sideways again.",
+  "version": "1.0.4",
+  "build": 6,
+  "minBuild": 6,
+  "notes": "Downloaded episodes now play in real full screen, and keep playing in the small player when you go back or change tabs. The clock and navigation bar come back after full screen.",
   "apks": {
-    "arm64-v8a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.3/AnimeTime-1.0.3.apk",
-    "armeabi-v7a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.3/AnimeTime-1.0.3-older-32bit-phones.apk"
+    "arm64-v8a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.4/AnimeTime-1.0.4.apk",
+    "armeabi-v7a": "https://github.com/urraf/animetime-releases/releases/download/v1.0.4/AnimeTime-1.0.4-older-32bit-phones.apk"
   },
   "sizes": {
     "arm64-v8a": 23466668,
     "armeabi-v7a": 21190672
   },
   "sha256": {
-    "arm64-v8a": "bc93db3002928433484265e0d90d26be31b4cdeaef254a24fcf2bd02582f1d41",
-    "armeabi-v7a": "07d6641ffcbb0874fef1db6d57a81e853571b1ece699e3c2bd6b2a28675f37ae"
+    "arm64-v8a": "93c52f1d32f9a87545e187d9792a4813d118f5d56a4b17c4214f0d29833d6935",
+    "armeabi-v7a": "e448c0a531e2100bc987b7436a7a50e20d781259d867e80f4dc58bc85b39001d"
   }
 }
